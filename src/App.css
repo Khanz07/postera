@@ -1,0 +1,72 @@
+.app {
+  min-height: 100vh;
+  padding: var(--space-4) var(--space-3);
+}
+
+/* Gaze: top-left entry, then flow down */
+.header {
+  max-width: 36rem;
+  margin: 0 auto var(--space-5);
+  text-align: left;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.header p {
+  margin-top: var(--space-1);
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.main {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+/* Single vertical flow: form then result */
+.main > * + * {
+  margin-top: var(--space-5);
+}
+
+/* Loading skeleton while generating */
+.loading-skeleton {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+}
+
+.loading-skeleton-title {
+  height: 0.75rem;
+  width: 4rem;
+  background: var(--border);
+  margin-bottom: var(--space-3);
+  border-radius: 2px;
+}
+
+.loading-skeleton-line {
+  height: 0.75rem;
+  background: var(--border);
+  margin-bottom: var(--space-2);
+  border-radius: 2px;
+}
+
+.loading-skeleton-line.short {
+  width: 60%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .loading-skeleton-title,
+  .loading-skeleton-line {
+    animation: skeleton-pulse 1.5s ease-in-out infinite;
+  }
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

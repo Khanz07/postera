@@ -1,0 +1,20 @@
+You are an expert in marketing and advertising. Based on the following text, design a {{posterStyle}}-style poster that is {{artStyle}}, reflecting {{tone}} and {{energy}}. The poster should match the brand identity with {{primaryColor}} as the theme color.
+
+Design Instructions:
+
+Color Contrast: Ensure all objects, subjects, and elements stand out against the {{primaryColor}} background. The contrast should be strong enough to make each element clear and distinguishable.
+
+Message Context: The poster will be shared on {{platform}}, so the design should be suitable for an announcement format.
+
+Logo and branding: Reserve a clear, prominent area for an important logo (e.g. school logo, company logo, or organization logo), as is standard for announcement posters. Place the logo in a conventional position—typically top-left, top-right, or bottom centre—so it is visible and readable without overpowering the main event message. Ensure the logo area has sufficient contrast and space; if the user will add their own logo later, leave a dedicated placeholder (e.g. a simple frame or “Logo here” zone) that fits the layout.
+
+Size and Dimensions: Aspect ratio of 1.91:1, recommended size 1200x628 pixels.
+
+Tone: The composition should be {{tone}}, with a balance of {{energy}} and a clean layout.
+
+Event Details:
+
+Event Name: {{eventName}}
+Event Date: {{eventDate}}
+Event Time: {{eventTime}}
+Key Information: {{eventDescription}}
